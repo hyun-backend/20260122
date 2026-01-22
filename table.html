@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>표 만들기</title>
+</head>
+<body>
+    <table border="1">
+    <caption>색깔의 종류</caption>
+    <thead>
+
+        <tbody>
+            <tr>
+        <th>종류</th> <th colspan="2" style="background-color: yellowgreen;">밝은 계열</th> <th>어두운 계열</th>
+     </tr>
+    </thead>
+     
+        <tr>
+        <td>1</td> <td> 빨강</td> <td>분홍색</td> <td>검정</td>
+     </tr>
+     <tr>
+        <td>2</td> <td>파랑</td> <td rowspan="2" style="background-color: skyblue;">하늘색</td> <td>회색</td>
+     </tr>
+     <tr>
+        <td>3</td> <td>노랑</td> <td>남색</td>
+     </tr>
+    </tbody>
+        
+    <tfoot>
+        <tr>
+        <td>합계</td> 
+        <td>3개</td> 
+        <td>3개</td> 
+        <td>3</td>
+     </tr>
+    </tfoot>
+    </table>
+
+    <!--
+    table 표 전체를 담는 컨테이너
+    caption 표의 제목
+    thread 해당 셀 그룹
+    tbody 데이터 셀 그룹
+    tfoot 바닥 셀 그룹
+    tr 행, 여러 개의 td, th 포함
+    th 제목(헤딩) 셀: 두꺼운 글꼴
+    td 데이터 셀(칸)
+    -->
+
+    <h3>표에 이미지 삽입</h3>
+    <table border="1">
+     <caption> 좋아하는 과일 </caption>
+     <tr>
+        <td>내용1 <img src="https://th.bing.com/th/id/OIP.IelY69p144PfEvVOPAjFKAHaE6?w=274&h=181&c=7&r=0&o=7&pid=1.7&rm=3" width="30"></td>
+        <td>내용2 <img src="https://th.bing.com/th/id/OIP.Ir_qQZHDMD_XfgR7oQ1W8AHaE9?w=237&h=180&c=7&r=0&o=7&pid=1.7&rm=3" width="30"></td>
+        <td>내용3 <img src="https://th.bing.com/th/id/OIP.WrrUhzGmXgaz7icRsylkAwHaFW?w=231&h=180&c=7&r=0&o=7&pid=1.7&rm=3" width="30"></td>
+    </table>
+</body>
+</html>
